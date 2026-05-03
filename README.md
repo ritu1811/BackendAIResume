@@ -83,6 +83,7 @@ python -m uvicorn app.main:app --reload
 ## 📖 API Documentation
 
 Once the server is running, visit the interactive documentation at:
+- **Scalar UI (Premium)**: `http://localhost:8000/scalar`
 - **Swagger UI**: `http://localhost:8000/docs`
 - **ReDoc**: `http://localhost:8000/redoc`
 

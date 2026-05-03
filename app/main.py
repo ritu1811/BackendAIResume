@@ -31,6 +31,15 @@ app.include_router(resumes.router, prefix="/api/resumes", tags=["Resume Manageme
 app.include_router(jobs.router, prefix="/api/jobs", tags=["Job Description Management"])
 app.include_router(ai.router, prefix="/api/ai", tags=["AI Integration"])
 
+from scalar_fastapi import get_scalar_api_reference
+
+@app.get("/scalar", include_in_schema=False)
+async def scalar_html():
+    return get_scalar_api_reference(
+        openapi_url=app.openapi_url,
+        title=app.title,
+    )
+
 @app.get("/")
 def root():
     return {"message": "Welcome to AI Recruitment Backend API"}
