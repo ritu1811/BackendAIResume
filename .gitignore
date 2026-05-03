@@ -1,0 +1,43 @@
+# ===========================================
+# SECURITY: Never commit these to GitHub!
+# ===========================================
+.env
+
+# ===========================================
+# Local Data (should not be in version control)
+# ===========================================
+# ChromaDB vector database (auto-generated locally)
+chroma_db/
+
+# Uploaded resume files
+uploads/
+
+# SQLite fallback database (if used locally)
+*.db
+
+# ===========================================
+# Python Environment
+# ===========================================
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# ===========================================
+# IDE & OS Files
+# ===========================================
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# ===========================================
+# Alembic (migrations auto-generated)
+# ===========================================
+# Keep alembic.ini and versions/ in git, but ignore the local db state

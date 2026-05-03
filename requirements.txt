@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]
+passlib
+bcrypt==4.0.1
+python-multipart
+pydantic
+email-validator
+pydantic-settings
+google-genai
+PyPDF2
+python-docx
+alembic
+chromadb
